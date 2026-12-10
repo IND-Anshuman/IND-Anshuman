@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=5FBDBF&center=true&vCenter=true&width=640&lines=I+make+LLM+calls+cheap%2C+bounded+and+retryable;I+turn+messy+model+output+into+validated+data;I+build+knowledge+graphs+agents+can+reason+over;I+ship+Rust+cores+behind+Python+APIs" alt="Typing animation: I make LLM calls cheap, bounded and retryable; I turn messy model output into validated data; I build knowledge graphs agents can reason over; I ship Rust cores behind Python APIs" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=5FBDBF&center=true&vCenter=true&width=640&lines=AI%2FML+engineer+%C2%B7+B.Tech+ECE+at+IIITDM+Jabalpur;I+build+the+engineering+around+language+models;Agents+that+plan%2C+check+and+correct+themselves;Memory%2C+retrieval+and+safe+tool+use;Open+to+AI%2FML+engineering+internships" alt="Typing animation: AI/ML engineer, B.Tech ECE at IIITDM Jabalpur. I build the engineering around language models: agents that plan, check and correct themselves; memory, retrieval and safe tool use. Open to AI/ML engineering internships." /></a>
 </p>
 
 <p align="center">
@@ -13,115 +13,89 @@
   <a href="https://discord.com/users/1374714895249178695"><img src="https://img.shields.io/badge/Discord-07090c?style=for-the-badge&logo=discord&logoColor=5fbdbf" alt="Discord" /></a>
 </p>
 
-B.Tech undergrad at **IIITDM Jabalpur**. I build the engineering around language models: the caching, budgets, parsing and retrieval that decide whether an LLM feature survives production. Most of it ships as small, tested libraries with a Rust core and a Python API.
+I'm Anshuman, a B.Tech undergrad in Electronics & Communication Engineering at **IIITDM Jabalpur**, and I build software with large language models. The part I care about most is everything around the model: how agents plan, check and correct their own steps, how they remember what they learned, how they use tools safely, and how a system verifies an answer before it returns it. I work mostly in **Python and Rust**, and I'm looking for an **AI/ML engineering internship**.
 
-<details>
-<summary><b><code>$ whoami --verbose</code></b></summary>
-<br/>
+## Who I am
 
-```python
-class Anshuman:
-    studying   = "B.Tech, IIITDM Jabalpur"
-    builds     = ["LLM infrastructure", "retrieval & GraphRAG", "agents"]
-    languages  = {"daily": ["Python", "Rust"], "web": ["TypeScript"]}
-    close_at_hand = ["LangGraph", "Neo4j", "FastAPI", "Qdrant"]
-    shipped    = ["llm-parry", "llm-beacon"]  # both on PyPI
-    previously = "Software development intern, Kalp Intelligence (summer 2026)"
-    won        = "CYHI Hackathon: team recommendation engine"
-    looking_for = "AI/ML engineering internship"
-```
-
-</details>
+<a href="https://www.anshumanbuilds.dev">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal session. whoami: Anshuman Singh, AI/ML engineer, B.Tech ECE at IIITDM Jabalpur (2024 to 2028). What pulls me in: agents that plan, check and correct their own steps; agent memory; safe tool use through the Model Context Protocol; verifying answers; crawling and API plumbing. Stack: Python, Rust, LangGraph, Neo4j, FastAPI, Qdrant, TypeScript. Track record: software development intern at Kalp Intelligence (May to July 2026), CYHI Hackathon winner, merged into pgmpy, two Rust-core libraries on PyPI. Next: looking for an AI/ML engineering internship." />
+</a>
 
 ## What I can build
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg" />
-  <img src="assets/capabilities-dark.svg" width="100%" alt="Six abilities, each wired to the repositories that prove it: LLM infrastructure (parry, beacon); retrieval and GraphRAG (git-GRAPH, Nsure_graph_AI); multi-agent systems (SEARCHOps, blog-BRAIN-AI); Rust cores behind Python APIs (beacon, parry); Indic speech and language (Indie-VOICE, Bharat_Translate); AI products end to end (MetaForge, WAREOps)." />
+  <img src="assets/capabilities-dark.svg" width="100%" alt="Six abilities, each wired to the work that proves it: self-checking agents (SEARCHOps, blog-BRAIN-AI); memory and retrieval (Nsure_graph_AI, git-GRAPH); ever-changing web data (adaptiveSCRAPE, SEARCHOps); LLM infrastructure with Rust under Python (parry, beacon); Indic speech and language (Indie-VOICE, Bharat_Translate); products end to end (MetaForge, WAREOps, Gram at Kalp)." />
 </picture>
 
-<sub>Every ability on the map names the repositories that prove it. Below, two of them run live.</sub>
+<sub>Every ability names the work that proves it. Three of them run below.</sub>
 
-## Watch it work
+## Watch the abilities work
 
-<a href="https://github.com/IND-Anshuman/parry">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal, two scenes. parry: one added line caches, budgets, rate-limits and retries an OpenAI call. beacon: JSON extracted from a chatty model reply; malformed output and schema violations fail loudly with exact positions." />
-</a>
+Each loop is how the real system behaves, taken from its own README or case study.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ability-agents-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ability-agents-light.svg" />
+  <img src="assets/ability-agents-dark.svg" width="100%" alt="SEARCHOps: planner, search, fetch, verifier, critic and report agents share memory in Redis, PostgreSQL, Qdrant and Neo4j. The verifier labels claims supported, contested or refuted using other sources; refuted claims are dropped; the critic turns gaps into new queries." />
+</picture>
 
-### [parry](https://github.com/IND-Anshuman/parry)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ability-graphrag-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ability-graphrag-light.svg" />
+  <img src="assets/ability-graphrag-dark.svg" width="100%" alt="Nsure Graph AI: vector search finds a flood exclusion and stops; the graph walk follows it through the Article 32 definition to a carve-back on page 212 that restores cover; then a local cross-encoder and Gemini rerank 100+ candidates down to 12 to 15." />
+</picture>
 
-Caching, per-model rate limits, cost tracking, budgets and retries in front of the SDKs you already use. Nothing to configure, no call site to rewrite.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ability-crawler-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ability-crawler-light.svg" />
+  <img src="assets/ability-crawler-dark.svg" width="100%" alt="adaptiveSCRAPE: a fetch starts with plain HTTP, is blocked, and escalates to an unlocker without needing a browser. When a redesign drops extraction confidence below 0.70, selector candidates are ranked by stability, canary-tested and promoted to a new extractor version with rollback." />
+</picture>
 
-```python
-import parry
-parry.install()  # the only line you add
-```
+## How I think and work
 
-<a href="https://pypi.org/project/llm-parry/"><img src="https://img.shields.io/pypi/v/llm-parry?style=flat-square&color=5fbdbf&labelColor=07090c&label=pypi" alt="PyPI version" /></a>
-<a href="https://pypi.org/project/llm-parry/"><img src="https://img.shields.io/pypi/dm/llm-parry?style=flat-square&color=f0a94e&labelColor=07090c" alt="Monthly downloads" /></a>
-<a href="https://www.anshumanbuilds.dev/parry/"><img src="https://img.shields.io/badge/docs-read-5fbdbf?style=flat-square&labelColor=07090c" alt="Docs" /></a>
+| I work by… | …and you can see it in |
+|---|---|
+| **A bet is not a result.** I write how I'll measure something before I have the numbers, and a number stays off a project page until its method is published. | [Nsure_graph_AI](https://github.com/IND-Anshuman/Nsure_graph_AI): the GraphRAG-vs-vector comparison is specified (same chunks, same reranker, same prompt; only retrieval differs) before any result is claimed. |
+| **The model proposes, the code decides.** An LLM labels and suggests; deterministic code sets citations, computes verdicts and gates promotions. | [SEARCHOps](https://github.com/IND-Anshuman/SEARCHOps): a claim whose quote isn't found verbatim on its page is dropped. [adaptiveSCRAPE](https://github.com/IND-Anshuman/adaptiveSCRAPE): an LLM-proposed selector fix ships only after a 100% schema-valid canary run. |
+| **Cheap first, escalate on evidence.** Spend compute only when the cheaper path has failed or can't answer. | Plain HTTP before a browser; a local cross-encoder before Gemini; Flash models for bulk extraction, Pro only for reranking and synthesis; every call cached. |
+| **Fail loudly, degrade gracefully.** Bad output is an error with a position, not a silent coercion, and a failing stage falls back instead of taking the answer down with it. | [beacon](https://github.com/IND-Anshuman/beacon) never repairs malformed JSON; Nsure falls back to cross-encoder scores if the Gemini rerank fails; adaptiveSCRAPE rolls an extractor back in one call. |
+| **Test everything that is deterministic.** The model isn't reproducible; the code around it is. | beacon's 111 golden-file snapshots run on Linux, macOS and Windows; SEARCHOps pins grounding and citations with an end-to-end test of the real graph on stubbed I/O. |
+| **Say when it's the wrong tool.** Every project write-up ends with its limitations. | [parry](https://github.com/IND-Anshuman/parry) states it's single-process, so multi-host deployments want a shared cache and a gateway instead. |
 
-</td>
-<td width="50%" valign="top">
+**On my desk now**
 
-### [beacon](https://github.com/IND-Anshuman/beacon)
+- Publishing the Nsure evaluation: graph-plus-vector against vector-only retrieval on real policy documents, method first, then the numbers.
+- Taking [git-GRAPH](https://github.com/IND-Anshuman/git-GRAPH) end to end, then measuring impact-analysis answers with and without the graph.
+- Going deeper on the problems that pull me in most: agent memory, and tool use that stays safe through MCP and A2A.
 
-Deterministic, tested building blocks for AI pipelines: JSON extraction, tool-call parsing, schema validation, PII redaction, retry classification and snapshot testing. Rust core, Python API.
+## How I got here
 
-```python
-from beacon import extract_json, validate_schema
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg" />
+  <img src="assets/journey-dark.svg" width="100%" alt="Timeline. Jul 2025: first merged PRs in BitByte Summer of Code; hackathon RAG over insurance policies. Oct 2025: Indic speech and translation. Nov 2025: a multi-agent system that researches and drafts blogs. Dec 2025: GraphRAG with a 1K+ node graph from 100+ policy documents. May 2026: software development intern at Kalp Intelligence. Jul 2026: five LangGraph agents with four-tier memory. Oct 2026: two Rust-core libraries on PyPI. Nov 2026: merged into pgmpy. Now: looking for an AI/ML engineering internship." />
+</picture>
 
-<a href="https://pypi.org/project/llm-beacon/"><img src="https://img.shields.io/pypi/v/llm-beacon?style=flat-square&color=5fbdbf&labelColor=07090c&label=pypi" alt="PyPI version" /></a>
-<a href="https://pypi.org/project/llm-beacon/"><img src="https://img.shields.io/pypi/dm/llm-beacon?style=flat-square&color=f0a94e&labelColor=07090c" alt="Monthly downloads" /></a>
-<a href="https://www.anshumanbuilds.dev/beacon/playground/"><img src="https://img.shields.io/badge/playground-try_it-5fbdbf?style=flat-square&labelColor=07090c" alt="Playground" /></a>
+## Selected work
 
-</td>
-</tr>
-</table>
+| Project | Ability it shows | What I built |
+|---|---|---|
+| [**SEARCHOps**](https://github.com/IND-Anshuman/SEARCHOps) | Self-checking agents | Five specialised LangGraph agents crawl the web with Firecrawl, share a four-tier memory built around a knowledge graph, and write research reports where every claim links to its source. |
+| [**Nsure_graph_AI**](https://github.com/IND-Anshuman/Nsure_graph_AI) | Memory & retrieval | GraphRAG over 100+ policy documents: a 1K+ node knowledge graph, embedding search plus graph-walk expansion, and reranking so multi-hop answers trace back to source clauses. |
+| [**git-GRAPH**](https://github.com/IND-Anshuman/git-GRAPH) | Memory & retrieval | Turns a Git repository into a temporal knowledge graph of code entities, tracks how they evolve, and answers agentic questions over the codebase. |
+| [**MetaForge**](https://github.com/IND-Anshuman/MetaForge) | Products, end to end | One video upload becomes captions, moderation verdicts, SEO metadata, translations and dubbed voiceovers, behind a safety gate that blocks flagged content first. |
+| [**Indie-VOICE**](https://github.com/IND-Anshuman/Indie-VOICE) · [**Bharat_Translate**](https://github.com/IND-Anshuman/Bharat_Translate) | Indic speech & language | Speech generation for 22+ Indian languages, and translation of code-mixed, romanised text like Hinglish and Tanglish. |
+| [**parry**](https://github.com/IND-Anshuman/parry) · [**beacon**](https://github.com/IND-Anshuman/beacon) | LLM infrastructure | Two libraries on PyPI with Rust cores: caching, budgets and retries in front of LLM SDKs, and deterministic parsing and validation of model output. |
 
-<details>
-<summary><b>What parry does to every call</b> (traced from <a href="https://github.com/IND-Anshuman/parry/blob/main/python/parry/_core.py"><code>_core.py</code></a>)</summary>
-<br/>
-
-```mermaid
-flowchart LR
-    A([your SDK call]) --> B{cached?}
-    B -- hit --> Z([response, $0])
-    B -- miss --> C{fits the budget?}
-    C -- no --> X([BudgetExceeded, before anything is sent])
-    C -- yes --> D[wait for the model's rate limit]
-    D --> E[pick an API key from the ring]
-    E --> F[[provider]]
-    F -- transient error --> G[back off] --> D
-    F -- ok --> H[record cost, store in cache] --> Y([response])
-```
-
-</details>
+**Also:** won the **CYHI Hackathon** with an AI team-recommendation engine used by 50+ participants · software development intern at **Kalp Intelligence**, shipping features for Gram across app and web · merged into [pgmpy](https://github.com/pgmpy/pgmpy/pull/3719), the toolkit for causal and probabilistic reasoning.
 
 ## Latest
 
 <!-- LATEST:START -->
-<table><tr><td width="33%" valign="top"><b>Latest releases</b><br/><br/><a href="https://pypi.org/project/llm-parry/1.0.0/"><b>parry</b> 1.0.0</a> · 10 Dec 2026<br/><br/><a href="https://pypi.org/project/llm-beacon/2.0.0/"><b>beacon</b> 2.0.0</a> · 10 Dec 2026<br/><br/><a href="https://pypi.org/project/llm-beacon/0.3.0/"><b>beacon</b> 0.3.0</a> · 05 Nov 2026<br/><br/><a href="https://pypi.org/project/llm-parry/0.2.0/"><b>parry</b> 0.2.0</a> · 03 Nov 2026</td><td width="33%" valign="top"><b>Merged upstream</b><br/><br/><a href="https://github.com/pgmpy/pgmpy/pull/3719">Remove deprecated pandas argument "inplace" from .d…</a><br/><sub>pgmpy/pgmpy · 20 Nov 2026</sub><br/><br/><a href="https://github.com/arjun7n9s/Verge/pull/1">Added a basic frontend skeleton</a><br/><sub>arjun7n9s/Verge · 06 Jul 2026</sub><br/><br/><a href="https://github.com/arjun7n9s/Wadla-Hackathon/pull/1">Add .gitignore file for Python project</a><br/><sub>arjun7n9s/Wadla-Hackathon · 18 Dec 2025</sub><br/><br/><a href="https://github.com/abhay-006/BHASHASETU/pull/1">making backend structure</a><br/><sub>abhay-006/BHASHASETU · 14 Oct 2025</sub></td><td width="33%" valign="top"><b>Recently pushed</b><br/><br/><a href="https://github.com/IND-Anshuman/beacon"><b>beacon</b></a><br/><sub>Python · 10 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/parry"><b>parry</b></a><br/><sub>Python · 10 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/when-eiip-goes-blind"><b>when-eiip-goes-blind</b></a><br/><sub>Python · 02 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/Resolve"><b>Resolve</b></a><br/><sub>TypeScript · 10 Nov 2026</sub></td></tr></table>
+<table><tr><td width="50%" valign="top"><b>Merged into other projects</b><br/><br/><a href="https://github.com/pgmpy/pgmpy/pull/3719">Remove deprecated pandas argument "inplace" from .d…</a><br/><sub>pgmpy/pgmpy · 20 Nov 2026</sub><br/><br/><a href="https://github.com/arjun7n9s/Verge/pull/1">Added a basic frontend skeleton</a><br/><sub>arjun7n9s/Verge · 06 Jul 2026</sub><br/><br/><a href="https://github.com/arjun7n9s/Wadla-Hackathon/pull/1">Add .gitignore file for Python project</a><br/><sub>arjun7n9s/Wadla-Hackathon · 18 Dec 2025</sub><br/><br/><a href="https://github.com/abhay-006/BHASHASETU/pull/1">making backend structure</a><br/><sub>abhay-006/BHASHASETU · 14 Oct 2025</sub></td><td width="50%" valign="top"><b>What I pushed to lately</b><br/><br/><a href="https://github.com/IND-Anshuman/beacon"><b>beacon</b></a><br/><sub>Python · 10 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/parry"><b>parry</b></a><br/><sub>Python · 10 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/when-eiip-goes-blind"><b>when-eiip-goes-blind</b></a><br/><sub>Python · 02 Dec 2026</sub><br/><br/><a href="https://github.com/IND-Anshuman/Resolve"><b>Resolve</b></a><br/><sub>TypeScript · 10 Nov 2026</sub></td></tr></table>
 <!-- LATEST:END -->
-
-## Also built
-
-| Project | Ability it proves | What it does |
-|---|---|---|
-| [**git-GRAPH**](https://github.com/IND-Anshuman/git-GRAPH) | Retrieval & GraphRAG | Parses a Git repository into a temporal knowledge graph of code entities, tracks how they evolve, and answers agentic questions over the codebase. |
-| [**SEARCHOps**](https://github.com/IND-Anshuman/SEARCHOps) | Multi-agent systems | Technology-intelligence platform: specialised agents on LangGraph research the web, build a knowledge graph and write reports. FastAPI, PostgreSQL, Redis, Qdrant, Neo4j. |
-| [**MetaForge**](https://github.com/IND-Anshuman/MetaForge) | AI products, end to end | One video upload becomes captions, moderation verdicts, SEO metadata, translations and dubbed voiceovers, behind a safety gate that blocks flagged content first. |
-| [**Nsure_graph_AI**](https://github.com/IND-Anshuman/Nsure_graph_AI) | Retrieval & GraphRAG | GraphRAG: retrieval over a knowledge graph instead of flat chunks. |
-| [**Indie-VOICE**](https://github.com/IND-Anshuman/Indie-VOICE) | Indic speech | Speech generation for 22+ Indian languages, built on Indic Parler-TTS. |
-| [**Bharat_Translate**](https://github.com/IND-Anshuman/Bharat_Translate) | Indic language | Translates code-mixed and romanised Indic text (Hinglish, Tanglish) with transliteration, confidence scoring and an LLM fallback. |
-
-**Upstream:** merged into [pgmpy](https://github.com/pgmpy/pgmpy/pull/3719), the Python toolkit for causal and probabilistic reasoning.
 
 ## Toolbox
 

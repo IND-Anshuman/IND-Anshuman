@@ -1,8 +1,7 @@
-"""Rewrite the LATEST block of README.md with live releases and activity.
+"""Rewrite the LATEST block of README.md with live GitHub activity.
 
-Three columns, all from public APIs: the newest PyPI releases of my packages,
-pull requests merged into other people's repositories, and the repositories I
-pushed to most recently. A daily GitHub Action runs it.
+Two columns, from the GitHub API: pull requests merged into other people's
+repositories, and the repositories I pushed to most recently. A daily GitHub Action runs it.
 
 Env: GITHUB_TOKEN (required), GH_USER (default IND-Anshuman).
 Run: python scripts/update_readme.py   (stdlib only)
@@ -22,7 +21,6 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 USER = os.environ.get("GH_USER", "IND-Anshuman")
 TOKEN = os.environ["GITHUB_TOKEN"]
-PACKAGES = {"llm-parry": "parry", "llm-beacon": "beacon"}
 START, END = "<!-- LATEST:START -->", "<!-- LATEST:END -->"
 
 
@@ -36,20 +34,6 @@ def get(url: str, auth: bool = False) -> dict | list:
 
 def day(iso: str) -> str:
     return datetime.fromisoformat(iso.replace("Z", "+00:00")[:19]).strftime("%d %b %Y")
-
-
-def releases(n: int = 4) -> list[str]:
-    out = []
-    for pkg, repo in PACKAGES.items():
-        data = get(f"https://pypi.org/pypi/{pkg}/json")
-        for version, files in data["releases"].items():
-            if files and not any(f.get("yanked") for f in files):
-                out.append((files[0]["upload_time"], pkg, repo, version))
-    out.sort(reverse=True)
-    return [
-        f'<a href="https://pypi.org/project/{pkg}/{v}/"><b>{repo}</b> {v}</a> · {day(ts)}'
-        for ts, pkg, repo, v in out[:n]
-    ]
 
 
 def upstream(n: int = 4) -> list[str]:
@@ -76,9 +60,9 @@ def pushed(n: int = 4) -> list[str]:
 
 
 def block() -> str:
-    cols = [("Latest releases", releases()), ("Merged upstream", upstream()), ("Recently pushed", pushed())]
+    cols = [("Merged into other projects", upstream()), ("What I pushed to lately", pushed())]
     cells = "".join(
-        f'<td width="33%" valign="top"><b>{title}</b><br/><br/>' + "<br/><br/>".join(rows or ["—"]) + "</td>"
+        f'<td width="50%" valign="top"><b>{title}</b><br/><br/>' + "<br/><br/>".join(rows or ["—"]) + "</td>"
         for title, rows in cols
     )
     return f"{START}\n<table><tr>{cells}</tr></table>\n{END}"

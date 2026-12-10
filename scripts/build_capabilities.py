@@ -18,12 +18,12 @@ BOX_W, BOX_H = 410, 92
 
 # (ability, what it means in practice, proof repositories)
 ABILITIES = [
-    ("LLM infrastructure", "caching, budgets, retries, parsing, PII redaction", "parry · beacon"),
-    ("Retrieval & GraphRAG", "knowledge graphs over code and documents", "git-GRAPH · Nsure_graph_AI"),
-    ("Multi-agent systems", "LangGraph agents that research, reason and write", "SEARCHOps · blog-BRAIN-AI"),
-    ("Rust where it's hot", "Rust cores behind Python APIs, shipped on PyPI", "beacon · parry"),
+    ("Self-checking agents", "plan, verify and correct their own steps", "SEARCHOps · blog-BRAIN-AI"),
+    ("Memory & retrieval", "GraphRAG and multi-tier agent memory", "Nsure_graph_AI · git-GRAPH"),
+    ("Ever-changing web data", "crawling, extraction, anti-bot handling", "adaptiveSCRAPE · SEARCHOps"),
+    ("LLM infrastructure", "caching, budgets, parsing; Rust under Python", "parry · beacon"),
     ("Indic speech & language", "TTS in 22+ languages, code-mixed translation", "Indie-VOICE · Bharat_Translate"),
-    ("AI products, end to end", "FastAPI services, vision, safety gates, dubbing", "MetaForge · WAREOps"),
+    ("Products, end to end", "FastAPI services, vision, shipped to deadlines", "MetaForge · WAREOps · Gram at Kalp"),
 ]
 
 THEMES = {
@@ -74,7 +74,7 @@ def build(t: dict, font_b64: str) -> str:
             f'<text x="{bx + 22:.0f}" y="{by + 76:.0f}" class="pr" fill="{accent}">→ {escape(proof)}</text></g>'
         )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">What I build, and the proof</title>
+<title id="t">What I can build, and the proof</title>
 <desc id="d">{escape("; ".join(f"{a}: {d} (see {p})" for a, d, p in ABILITIES))}.</desc>
 <defs><style>
 @font-face{{font-family:'Syne';font-weight:800;src:url(data:font/woff2;base64,{font_b64}) format('woff2')}}

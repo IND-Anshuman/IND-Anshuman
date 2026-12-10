@@ -1,10 +1,7 @@
-"""Write assets/terminal.svg: a looping two-scene terminal that shows what parry and beacon do.
+"""Write assets/terminal.svg: a looping, two-scene terminal session about me.
 
-Scene 1, parry: one added line puts caching, budgets, rate limits and retries
-in front of an OpenAI call. Scene 2, beacon: JSON pulled out of a chatty model
-reply, then malformed output and schema violations fail loudly with positions.
-Every command and message is taken from the two projects' READMEs.
-
+Scene 1: who I am and what pulls me in. Scene 2: track record and what's next.
+Every line restates what anshumanbuilds.dev and the résumé already say.
 Commands type out with SMIL, output appears at once, scenes swap, then loop.
 Run: python scripts/build_terminal.py   (stdlib only)
 """
@@ -29,37 +26,36 @@ C = dict(bg="#07090c", bar="#0d1218", border="#1f2b36", text="#e8eef2", muted="#
 
 # (prompt, text, kind, pause before the line)
 SCENES = [
-    ("~/demo: parry, one line in front of every LLM call", [
-        ("$ ", "pip install llm-parry", "cmd", 0.6),
-        ("", "Successfully installed llm-parry-1.0.0", "ok", 0.7),
-        ("$ ", "python", "cmd", 0.4),
-        (">>> ", "import parry, openai", "cmd", 0.3),
-        (">>> ", "parry.install()  # the only line you add", "cmd", 0.3),
-        (">>> ", "client = openai.OpenAI()", "cmd", 0.3),
-        (">>> ", 'r = client.chat.completions.create(model="gpt-4o", messages=[{"role": "user", "content": "Hello"}])', "cmd", 0.3),
-        ("", "# cached, rate-limited, cost-tracked, retried on transient failure", "note", 0.5),
-        (">>> ", "parry.stats()", "cmd", 0.5),
-        ("", "ParryStats(cache_hits=0, cache_misses=1, tokens_cached=0, total_cost_usd=0.000043, ...)", "out", 0.6),
+    ("anshuman@iiitdmj: ~", [
+        ("$ ", "whoami", "cmd", 0.6),
+        ("", "Anshuman Singh · AI/ML engineer · B.Tech ECE, IIITDM Jabalpur (2024–2028)", "hi", 0.4),
+        ("$ ", "cat ~/what-pulls-me-in.md", "cmd", 0.7),
+        ("", "# the engineering around the model", "head", 0.4),
+        ("", "- agents that plan, check and correct their own steps", "out", 0.25),
+        ("", "- memory: agents that remember what they learned earlier", "out", 0.25),
+        ("", "- tool use done safely, through the Model Context Protocol", "out", 0.25),
+        ("", "- verifying an answer before it is returned", "out", 0.25),
+        ("", "- the plumbing: crawling sites that keep changing, APIs with clear contracts", "out", 0.25),
+        ("$ ", "echo $STACK", "cmd", 0.6),
+        ("", "Python · Rust · LangGraph · Neo4j · FastAPI · Qdrant · TypeScript", "ok", 0.3),
     ]),
-    ("~/demo: beacon, deterministic parsing around a nondeterministic model", [
-        ("$ ", "pip install llm-beacon", "cmd", 0.6),
-        ("", "Successfully installed llm-beacon-2.0.0", "ok", 0.7),
-        ("$ ", "python", "cmd", 0.4),
-        (">>> ", "from beacon import extract_json, validate_schema", "cmd", 0.3),
-        (">>> ", "extract_json('Sure! ```json\\n{\"intent\": \"cancel\", \"confidence\": 0.93}\\n```')", "cmd", 0.4),
-        ("", "{'intent': 'cancel', 'confidence': 0.93}", "out", 0.5),
-        (">>> ", "extract_json('The user wants to {\"intent\": cancel')", "cmd", 0.5),
-        ("", "MalformedOutputError: expected a JSON value, found 'c' (line 1, column 30)", "err", 0.5),
-        (">>> ", 'validate_schema({"intent": "explode", "confidence": 1.5}, schema)', "cmd", 0.5),
-        ("", "SchemaValidationError: 2 schema violations:", "err", 0.5),
-        ("", '  - /intent: "explode" is not one of ["cancel", "refund", "question"]', "err", 0.05),
-        ("", "  - /confidence: 1.5 is greater than the maximum of 1", "err", 0.05),
+    ("anshuman@iiitdmj: ~/track-record", [
+        ("$ ", "ls ~/track-record", "cmd", 0.6),
+        ("", "kalp-intelligence/   software development intern, May–Jul 2026: shipped Gram features, app and web", "out", 0.4),
+        ("", "cyhi-hackathon/      winner: AI team-recommendation engine used by 50+ participants", "out", 0.25),
+        ("", "pgmpy/               merged upstream into the causal-reasoning toolkit", "out", 0.25),
+        ("", "pypi/                two LLM-infrastructure libraries with Rust cores, published on PyPI", "out", 0.25),
+        ("$ ", "cat ~/certs", "cmd", 0.7),
+        ("", "MCP: Rich-Context AI Apps (Anthropic × DeepLearning.AI) · A2A protocol · Master RAG", "out", 0.3),
+        ("$ ", "echo $NEXT", "cmd", 0.7),
+        ("", "Looking for an AI/ML engineering internship → anshumanbuilds.dev", "hi", 0.4),
     ]),
 ]
 
 
 def colour(kind: str) -> str:
-    return {"cmd": C["text"], "ok": C["ok"], "out": C["muted"], "note": C["subtle"], "err": C["err"]}[kind]
+    return {"cmd": C["text"], "ok": C["ok"], "out": C["muted"], "note": C["subtle"], "err": C["err"],
+            "head": C["cold"], "hi": C["warm"]}[kind]
 
 
 def timeline() -> tuple[list[list[tuple[float, float]]], list[tuple[float, float]], float]:
@@ -119,8 +115,8 @@ def build() -> str:
     H = TOP + rows_max * LINE + 10
     mono = "ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,monospace"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">parry and beacon in a terminal</title>
-<desc id="d">Scene one: pip install llm-parry, parry.install() before an OpenAI call, parry.stats() reports cache and cost. Scene two: beacon extracts JSON from a chatty model reply, and reports malformed output and schema violations with exact positions.</desc>
+<title id="t">A terminal session about Anshuman Singh</title>
+<desc id="d">whoami: Anshuman Singh, AI/ML engineer, B.Tech ECE at IIITDM Jabalpur. Interests: agents that check their own steps, agent memory, safe tool use through MCP, verified answers, crawling and API plumbing. Stack: Python, Rust, LangGraph, Neo4j, FastAPI, Qdrant, TypeScript. Track record: intern at Kalp Intelligence, CYHI Hackathon winner, merged into pgmpy, two Rust-core libraries on PyPI. Next: looking for an AI/ML engineering internship.</desc>
 <defs>{''.join(defs)}<style>text{{font-family:{mono};font-size:15px}}</style></defs>
 <rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="14" fill="{C['bg']}" stroke="{C['border']}" stroke-width="1.5"/>
 <path d="M.75 46V14.75A14 14 0 0 1 14.75 .75h{W - 29.5}a14 14 0 0 1 14 14V46z" fill="{C['bar']}"/>
